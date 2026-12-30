@@ -1,0 +1,50 @@
+﻿id,language,question,model,temperature,answer,answer_time_seconds
+2,English,Why is customer feedback important for a business?,Qwen3.5-2B,0.2,"Customer feedback is the lifeblood of any successful business. It serves as a direct line of communication between a company and its customers, acting as both a diagnostic tool for improvement and a strategic asset for growth.
+
+Here are the key reasons why customer feedback is crucial:
+
+### 1. Identifying Product and Service Gaps
+Feedback reveals exactly what customers love and, more importantly, what they dislike. By analyzing this data, businesses can pinpoint specific areas where their products or services fall short. This allows for targeted improvements that directly address customer pain points, leading to higher satisfaction and retention.
+
+### 2. Driving Innovation and Feature Development
+Customer feedback often highlights emerging needs that the business hasn't yet anticipated. When customers express a desire for a new feature or a specific functionality, it provides a roadmap for future product development. This ensures that the business stays ahead of the curve and remains relevant in a rapidly changing market.
+
+### 3. Building Trust and Loyalty
+When customers feel heard",12.66
+6,Roman Urdu,Customer feedback business ke liye kyun zaroori hai?,Qwen3.5-2B,0.2,"Customer feedback (ya customer reviews) ek business ke liye **sabse badi asset** hai. Iske liye zaroori hain kiun ke yeh sirf ""jaise hi likhna"" nahi balki ek **strategic tool** ban jata hai.
+
+Yahan customer feedback ke liye mukhya karan diye gaye hain:
+
+### 1. Product aur Service Improvement (Sabse Zaroori)
+Ye sabse badi benefit hai. Feedback kaam karne ke baad aap ko pata chalta hai ki:
+*   Kya customer kaam karta hai?
+*   Kya koi feature missing hai?
+*   Kya service mein koi problem hai?
+*   Kya product quality kharab hai?
+
+Isse aap product ko market mein release karne se pehle **fix kar sakte hain**, jisse customer satisfaction badh jayegi",12.63
+10,Urdu,آن لائن مصنوعات فروخت کرنے سے کاروبار کو کیا فائدہ ہوتا ہے؟,Qwen3.5-2B,0.2,"آن لائن مصنوعات فروخت کرنے (Online Product Selling) کا کاروبار کبھی کبھار ایک چھوٹا سا شروع ہوتا ہے، لیکن اس کے بعد آپ کو بہت سے اہم فوائد حاصل ہو سکتے ہیں۔ یہاں کچھ کلیدی فوائد درج ہیں:
+
+**1. کاروبار کا آغاز آسان ہونا**
+انٹرنیٹ پر کئی بڑے مارکیٹنگ اور ڈیٹا سروسز موجود ہیں جو آپ کو شروع کرنے میں مدد دیتے ہیں۔ آپ کو اپنی ویب سائٹ، سوشل میڈیا پروفائل یا ایپس بنانے کی ضرورت نہیں پڑتی، صرف آپ کا پروڈکٹ اور اس کی قیمت بنائیں۔
+
+**2. 24 گھنٹے کی کامیابی (24/7 Availability)**
+انٹرنی",12.76
+2,English,Why is customer feedback important for a business?,Qwen3.5-2B,1.0,"Customer feedback is the lifeblood of any successful business because it provides a direct window into what matters most to your customers while offering a roadmap for continuous improvement. Beyond simply knowing ""what"" people are saying, actionable feedback allows businesses to anticipate needs before they become problems and drive long-term growth.
+
+Here are the key reasons why customer feedback is crucial:
+
+### 1. Identifying Product Strengths and Weaknesses
+Feedback helps you understand exactly what is working perfectly (highly rated features) and where things need significant improvement (complaints or missed opportunities). This data enables you to prioritize resources effectively, fixing the things that hurt the most and enhancing where people are already happy.
+
+### 2. Shaping the Future of Products and Services
+Customer feedback is not just retrospective; it is a leading indicator of future trends. By listening to customer needs, you stay ahead of competitors who may have already lost the market due to misreading consumer trends. This keeps your product strategy relevant and",12.72
+6,Roman Urdu,Customer feedback business ke liye kyun zaroori hai?,Qwen3.5-2B,1.0,"Customer feedback business ke liye kaafi zaroori hota hai kyunki yeh sirf ek simple data point nahi hai, balki yeh companies ko **business ko maloomat dalta hai**. Har company ke business model alag hota hai, lekin universal rules ye hain:
+
+1.  **Product Improvement aur Quality Control:** Sabse pehle feedback ka zariya company ye samajh sakte hai ki customers kismat kaha use karein. Agar koi feature nahi work kar raha hai ya customer complain kar raha hai, tabhi usi par fix karne ka kaam start ho jata hai. Badshahi ka khaas tarah mein innovation banana bhi iska result hai.
+
+2.  **Marketing aur Sales Strategy:** Jis ek cheez customer behtar samajh le, usse wo aur orders deti hai. Feedback se company pata lene chahiye ki k",12.5
+10,Urdu,آن لائن مصنوعات فروخت کرنے سے کاروبار کو کیا فائدہ ہوتا ہے؟,Qwen3.5-2B,1.0,"آن لائن مصنوعات فروخت کرنا صرف ایک ماہرے کھانے کے چارٹ نہیں ہے، بلکہ یہ ایک قابلِ تحفظ اور پلگگین (Plug-and-Play) کمپنی بنانے کا سب سے بڑا انتہاستارہ مقصد ہے۔ اس کے اصلی فوائد مختلف پہلوؤں کو مدنظر رکھتے ہوئے یہاں تفصیل سے بیان کیے گئے ہیں:
+
+### 1. جگہ کی کمی میں اضافے
+یہ ایک عالمی مسائل ہے کہ کپڑے اور سامان پر بڑی جگہ ہونے کی ضرورت ہے۔ آن لائن بیچش کرنے سے آپ کو ملک کے داخلی بگاڑ (Dump) کو روکا جا سکتا ہے اور جاری خریداریوں کو بچایا جا سکتا ہے، جس سے زمین، گھر اور پارکوں پر ب",12.78

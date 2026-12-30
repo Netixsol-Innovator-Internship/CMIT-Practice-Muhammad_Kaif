@@ -1,0 +1,5 @@
+﻿model,temperature,total_answers,average_answer_time,fastest_answer,slowest_answer
+Qwen3.5-2B,0.2,3,12.68,12.63,12.76
+Qwen3.5-2B,1.0,3,12.67,12.5,12.78
+Qwen3.5-4B,0.2,3,16.79,16.73,16.89
+Qwen3.5-4B,1.0,3,16.78,16.7,16.86

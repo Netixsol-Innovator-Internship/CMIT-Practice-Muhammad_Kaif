@@ -1,0 +1,28 @@
+﻿id,language,question,model,temperature,answer,answer_time_seconds
+2,English,Why is customer feedback important for a business?,Qwen3.5-4B,0.2,"Customer feedback is often described as the **lifeblood of a business**. It serves as a direct line of communication between the company and the people who drive its revenue. Without it, a business is essentially flying blind, making decisions based on assumptions rather than reality.
+
+Here are the key reasons why customer feedback is critical for business success:
+
+### 1. Drives Product and Service Improvement
+Feedback provides real-world data on what works and what doesn't.
+*   **Identify Pain Points:** Customers will often point out bugs, confusing features, or service gaps that internal teams missed.
+*   **Prioritize Development:** Instead of guessing what to build next, companies can focus resources on features that customers actually want and need.
+*   **Iterate Faster:** Continuous feedback loops allow businesses to refine their offerings quickly, staying ahead of competitors.
+
+### 2. Enhances Customer Loyalty and Retention
+Customers feel valued when their opinions are heard and acted upon.
+*",16.73
+6,Roman Urdu,Customer feedback business ke liye kyun zaroori hai?,Qwen3.5-4B,0.2,"Customer feedback (mushahid) kisi bhi business ke liye sirf ek option nahi, balki ek **zariya (channel)** hai jisse aap apne business ko behtar bana sakte hain. Iske kuch mukhya fayde aur zarooriyat ye hain:
+
+### 1. Customer Satisfaction aur Loyalty Badhana
+Jab aap customers se unki baat sunte hain aur unki shikayat ya sujhav par amal karte hain, toh unka mehsoos hota hai ki unki raaye matter karti hai. Ye unhe **loyal** banata hai aur unhe wapas aane par majboor karta hai. Ek satisfied customer naye customers se zyada value deta hai.
+
+### 2. Product ya Service ko Improve karna
+Feedback se aapko pata chalta hai ki:
+*   Product mein koi",16.89
+10,Urdu,آن لائن مصنوعات فروخت کرنے سے کاروبار کو کیا فائدہ ہوتا ہے؟,Qwen3.5-4B,0.2,"آن لائن مصنوعات فروخت کرنا (آن لائن بیزنس) آج کے دور میں کاروبار کے لیے ایک بہت ہی طاقتور اور منافع بخش ذریعہ بن چکا ہے۔ اس کے پیچھے کئی اہم فوائد چھپے ہوئے ہیں جو روایتی کاروبار کے مقابلے میں کاروبار کو آگے بڑھانے میں مدد دیتے ہیں:
+
+یہاں ان فوائد کی تفصیل دی جا رہی ہے:
+
+**1. گلوبل مارکیٹ تک رسائی (Global Market Access)**
+آن لائن بیزنس کی سب سے بڑی خصوصیت یہ ہے کہ آپ اپنے مقامی بازار کی حدود سے باہر جا سکتے ہیں۔ آپ اپنے پروڈکٹس کو دنیا بھر کے گاہکوں تک پہنچا سکتے ہیں، چاہے وہ آپ کے ش",16.76

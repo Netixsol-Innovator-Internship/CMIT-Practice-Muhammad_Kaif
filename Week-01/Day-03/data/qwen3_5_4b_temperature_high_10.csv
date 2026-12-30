@@ -1,0 +1,26 @@
+﻿id,language,question,model,temperature,answer,answer_time_seconds
+2,English,Why is customer feedback important for a business?,Qwen3.5-4B,1.0,"Customer feedback is often referred to as the ""voice of the customer,"" but it is far more than just a collection of opinions. It serves as a critical strategic asset that drives growth, sustainability, and innovation.
+
+Here are the key reasons why customer feedback is essential for a business:
+
+### 1. Validating the Market and Product-Market Fit
+Feedback acts as real-world validation. Before a company spends millions on marketing or scaling production, they can test a product's core features, pricing, and user experience with actual users. This helps identify what works and what doesn't, reducing the risk of launching a product that the market never wants.
+
+### 2. Driving Product Innovation and Improvement
+What customers say reveals gaps in your current offering. By analyzing complaints, suggestions, and praise, businesses can:
+*   Prioritize feature development based on actual user demand.
+*   Refine the user experience to remove friction points.
+*   Introduce new services that solve problems",16.86
+6,Roman Urdu,Customer feedback business ke liye kyun zaroori hai?,Qwen3.5-4B,1.0,"Customer feedback (mastahid ki fikr) kisi bhi business ke liye sirf ek zaroori tareen nahi hai, balki uski **sachi aankh** hai. Yeh woh data hai jisse aapko pata chalta hai ki aapka business kya chal raha hai aur kya sudharni chahiye.
+
+Yahan kuch mukhya wajoohat (reasons) hain ki feedback business ke liye kitna zaroori hai:
+
+**1. Customers ko samajhne mein madad (Understanding Customer Needs)**
+Purta aapka product ya service kitni achi hai, ya shayad samasyan (challenges) hain. Customers apni fikr direct likh kar batate hain. Is se aap apne product ko market ki zaroorat ke mutabiq sudha sakte hain aur naye features add kar sakte",16.79
+10,Urdu,آن لائن مصنوعات فروخت کرنے سے کاروبار کو کیا فائدہ ہوتا ہے؟,Qwen3.5-4B,1.0,"آن لائن مصنوعات فروخت کرنا آج کے جدید دور (Digital Era) میں کسی بھی کاروبار کے لیے انتہائی اہم اور منافع بخش کام ہے۔ اس کے بعد فراہمی کے تمام فائدے درج ذیل ہیں:
+
+**1. کم عملی خرچ اور پینٹر کا استعمال کم**
+آن لائن دکان کھولنے کے لیے غیر ضروری خرچ یا فکسچر کے خرچ یا کچھ زیادہ ہو سکتا ہے، جیائس کے گھر کھلنے کے لیے زیادہ خرچ یا کچھ زیادہ ہو سکتا ہے۔ یہ بات کہیں زیادہ اہم ہے۔
+
+**2. لگیٹھ اور زیادہ لوگوں تک پہنچ**
+آن لائن دکان کا دورانیہ کھولنے کے لیے زیادہ لوگوں تک پہنچ کر لگانا چ",16.7

@@ -1,0 +1,4 @@
+language,messages_per_day,sample_total_tokens,sample_sentence_count,average_tokens_per_message,estimated_daily_input_tokens
+English,200,47,10,4.7,940
+Roman Urdu,200,74,10,7.4,1480
+Urdu,200,65,10,6.5,1300

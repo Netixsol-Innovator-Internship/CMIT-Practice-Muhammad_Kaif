@@ -1,0 +1,10 @@
+﻿dataset,text_type,o200k_base_total,cl100k_base_total
+General Sentences,english,47,47
+General Sentences,roman_urdu,74,85
+General Sentences,urdu,65,203
+Business Sentences,english,49,49
+Business Sentences,roman_urdu,82,92
+Business Sentences,urdu,106,294
+Spelling Comparison,spelling_1,4,4
+Spelling Comparison,spelling_2,8,8
+Spelling Comparison,spelling_3,8,10

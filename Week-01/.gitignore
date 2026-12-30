@@ -1,0 +1,209 @@
+
+# ==========================================
+# PYTHON VIRTUAL ENVIRONMENTS
+# ==========================================
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+**/.env/
+**/virtualenv/
+**/virtualenvs/
+
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.template
+
+# ==========================================
+# PYTHON CACHE AND COMPILED FILES
+# ==========================================
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+Python
+
+# ==========================================
+# TESTING AND COVERAGE
+# ==========================================
+**/.pytest_cache/
+**/.tox/
+**/.nox/
+**/.coverage
+**/.coverage.*
+**/htmlcov/
+**/coverage/
+**/coverage.xml
+**/nosetests.xml
+**/test-results/
+**/junit.xml
+
+# ==========================================
+# TYPE CHECKING AND LINTING
+# ==========================================
+**/.mypy_cache/
+**/.dmypy.json
+**/dmypy.json
+**/.pyre/
+**/.ruff_cache/
+**/.hypothesis/
+**/.pytype/
+
+# ==========================================
+# JUPYTER NOTEBOOK
+# ==========================================
+**/.ipynb_checkpoints/
+**/.jupyter/lab/workspaces/
+**/jupyter_runtime/
+
+# ==========================================
+# MACHINE LEARNING AND AI CACHES
+# ==========================================
+**/.cache/
+**/huggingface_cache/
+**/transformers_cache/
+**/datasets_cache/
+**/wandb/
+**/mlruns/
+**/lightning_logs/
+**/ray_results/
+**/tensorboard/
+**/runs/
+**/checkpoints/
+**/model_cache/
+
+# Downloaded model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.hdf5
+*.pb
+*.tflite
+*.gguf
+*.bin
+
+# ==========================================
+# DATA SCIENCE TEMPORARY FILES
+# ==========================================
+*.parquet.tmp
+*.feather.tmp
+*.pickle
+*.pkl
+*.joblib
+*.dill
+*.tmp
+*.temp
+*.bak
+*.old
+*.swp
+*.swo
+
+# ==========================================
+# BUILD AND DISTRIBUTION
+# ==========================================
+**/build/
+**/dist/
+**/*.egg-info/
+**/wheels/
+**/pip-wheel-metadata/
+
+# ==========================================
+# NODE.JS AND JAVASCRIPT
+# ==========================================
+**/node_modules/
+**/bower_components/
+**/.npm/
+**/.yarn/
+**/.pnpm-store/
+**/coverage/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# ==========================================
+# IDE AND EDITOR SETTINGS
+# ==========================================
+**/.idea/
+**/.vscode/
+**/*.sublime-workspace
+**/*.sublime-project
+**/.fleet/
+**/.history/
+
+# ==========================================
+# OPERATING SYSTEM FILES
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.Spotlight-V100/
+.Trashes/
+
+# ==========================================
+# LOGS
+# ==========================================
+*.log
+logs/
+log/
+
+# ==========================================
+# DATABASE AND LOCAL STORAGE
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# ==========================================
+# LOCAL CONFIGURATION
+# ==========================================
+*.local
+*.local.json
+*.local.yaml
+*.local.yml
+
+# ==========================================
+# TEMPORARY EXPORTS
+# ==========================================
+*.download
+*.partial
+*.crdownload
+*.cache.tmp
+
+# ==========================================
+# SECURITY AND CERTIFICATES
+# ==========================================
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.secret
+
+# ==========================================
+# KEEP EXAMPLE CONFIGURATION FILES
+# ==========================================
+!.env.example
+!.env.template
+
+# Large Day-01 datasets
+Week-01/Day-01/data/raw/twcs.csv
+Week-01/Day-01/data/processed/clean.csv
+
+# Exclude large datasets
+Day-01/data/raw/twcs.csv
+Day-01/data/processed/clean.csv

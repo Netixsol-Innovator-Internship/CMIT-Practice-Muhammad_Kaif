@@ -29,7 +29,7 @@ Both models were tested on a Kaggle notebook using a Tesla T4 GPU with 14.56 GB 
 Measurement, Qwen3.5-2B, Qwen3.5-4B
 
 Total Answers, 10, 10
-Average Answer Time, 12.68 sec, 16.86 sec
+Average Answer Time, 13.02 sec, 16.95 sec
 Average GPU Memory, 3.09 GB, 5.40 GB
 
 Qwen3.5-2B generated answers faster and used less GPU memory in our tests. Qwen3.5-4B took more time and memory.

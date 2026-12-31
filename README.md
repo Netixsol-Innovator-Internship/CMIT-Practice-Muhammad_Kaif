@@ -41,4 +41,18 @@ Learned how tokenizers divide text into tokens, how token counts differ between 
 
 Learned how to load and run open-source models, compare their performance, understand temperature settings, and troubleshoot errors. Also understood how model size affects speed and memory usage.
 
-## Day 04 – ??
+## Day 04 – Model Evaluation and Business Discovery
+
+**Tasks:**
+- Prepared a dataset containing 20 business-related questions.
+- Generated answers using Qwen3.5-2B and Qwen3.5-4B.
+- Manually scored both models using a 0–2 scoring guide.
+- Recorded reasons for the scores.
+- Identified and documented five model failures.
+- Researched potential business prospects in Faisalabad.
+- Prepared introduction emails for three businesses.
+- Conducted a mock business interview with a travel agency.
+
+**Understanding:**
+
+Learned how to evaluate language model answers using human judgment, identify incorrect or misleading responses, and document model failures. Also explored how AI automation can help small businesses with their daily operations, prepared business outreach messages, and practised understanding business needs through a mock interview.

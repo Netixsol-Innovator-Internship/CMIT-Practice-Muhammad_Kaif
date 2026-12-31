@@ -1,50 +1,50 @@
-﻿id,language,question,model,temperature,answer,answer_time_seconds
-2,English,Why is customer feedback important for a business?,Qwen3.5-2B,0.2,"Customer feedback is the lifeblood of any successful business. It serves as a direct line of communication between a company and its customers, acting as both a diagnostic tool for improvement and a strategic asset for growth.
+﻿id,model,language,question,answer,temperature,answer_time_seconds
+2,Qwen3.5-2B,English,How can AI help small businesses manage their inventory?,"AI is transforming small businesses by turning chaotic inventory management into a streamlined, data-driven process. For small enterprises, where capital and time are limited, AI offers specific tools to reduce waste, prevent stockouts, and optimize cash flow.
 
-Here are the key reasons why customer feedback is crucial:
+Here are the key ways AI can help:
 
-### 1. Identifying Product and Service Gaps
-Feedback reveals exactly what customers love and, more importantly, what they dislike. By analyzing this data, businesses can pinpoint specific areas where their products or services fall short. This allows for targeted improvements that directly address customer pain points, leading to higher satisfaction and retention.
+### 1. Predictive Demand Forecasting
+Instead of guessing how much to order based on past sales, AI analyzes historical data combined with external factors (like weather trends, holidays, or seasonal shifts) to predict future demand with high accuracy.
+*   **The Benefit:** Small businesses avoid the ""bullwhip effect"" (where small fluctuations in demand cause massive inventory swings) and ensure they have enough stock to sell without tying up too much capital.
 
-### 2. Driving Innovation and Feature Development
-Customer feedback often highlights emerging needs that the business hasn't yet anticipated. When customers express a desire for a new feature or a specific functionality, it provides a roadmap for future product development. This ensures that the business stays ahead of the curve and remains relevant in a rapidly changing market.
+### 2. Automated Reordering and Just-in-Time (JIT)
+AI systems can monitor stock levels in real-time. When an item hits a predefined threshold, the AI automatically generates purchase orders or alerts the warehouse manager to restock.
+",0.2,12.77
+6,Qwen3.5-2B,Roman Urdu,AI business ke stock aur inventory ko manage karne mein kaise madad karti hai?,"AI (Artificial Intelligence) businesses mein stock aur inventory management ko manage karne mein ek bahut hi unique aur powerful tareeka hai. Yeh traditional retail ya manufacturing models se alag hota hai kyunki yahan **predictive analytics** aur **automated workflows** ka use kiya jata hai.
 
-### 3. Building Trust and Loyalty
-When customers feel heard",12.66
-6,Roman Urdu,Customer feedback business ke liye kyun zaroori hai?,Qwen3.5-2B,0.2,"Customer feedback (ya customer reviews) ek business ke liye **sabse badi asset** hai. Iske liye zaroori hain kiun ke yeh sirf ""jaise hi likhna"" nahi balki ek **strategic tool** ban jata hai.
+Yahan AI ke stock aur inventory management mein kya-kya tareeke madad karte hain:
 
-Yahan customer feedback ke liye mukhya karan diye gaye hain:
+### 1. Real-time Demand Forecasting (Pehchanne ke liye Prediction)
+Traditional business mein stock badhane ke liye sirf purane data ya past sales ka use hota hai, jo aksar inaccurate hota hai. AI ise badal deta hai:
+*   **Pattern Recognition:** AI algorithms (jaise Machine Learning) past sales data, seasonal trends, holidays, aur market events ko analyze karke future demand ko predict karte hain.
+*   **Example:** Agar AI ko pata chala",0.2,12.79
+10,Qwen3.5-2B,Urdu,چھوٹے کاروبار میں مصنوعی ذہانت استعمال کرنے کے کیا خطرات ہو سکتے ہیں؟,"چھوٹے کاروبار میں مصنوعی ذہانت (AI) کا استعمال ایک بہت ہی اہم اور مقبول فیصلہ ہے، لیکن اس کے ساتھ ساتھ کئی انتہائی خطرناک اور متاثرکن عوامل بھی ہیں جو آپ کو غلط فہمیوں سے بچانے کی ضرورت ہوتی ہے۔
 
-### 1. Product aur Service Improvement (Sabse Zaroori)
-Ye sabse badi benefit hai. Feedback kaam karne ke baad aap ko pata chalta hai ki:
-*   Kya customer kaam karta hai?
-*   Kya koi feature missing hai?
-*   Kya service mein koi problem hai?
-*   Kya product quality kharab hai?
+یہاں چھوٹے کاروبار کے لیے مصنوعی ذہانت کے استعمال کے **مہنگائیوں، غلط فہمیوں اور اخلاقی خطرات** کی تفصیل دی گئی ہے:
 
-Isse aap product ko market mein release karne se pehle **fix kar sakte hain**, jisse customer satisfaction badh jayegi",12.63
-10,Urdu,آن لائن مصنوعات فروخت کرنے سے کاروبار کو کیا فائدہ ہوتا ہے؟,Qwen3.5-2B,0.2,"آن لائن مصنوعات فروخت کرنے (Online Product Selling) کا کاروبار کبھی کبھار ایک چھوٹا سا شروع ہوتا ہے، لیکن اس کے بعد آپ کو بہت سے اہم فوائد حاصل ہو سکتے ہیں۔ یہاں کچھ کلیدی فوائد درج ہیں:
+### 1. مہنگائیوں کا خطرہ (High Costs)
+چھوٹے کاروبار میں مالیات کا بہت زیادہ حصہ مہنگائیوں سے جڑا ہوتا ہے۔
+*   **پھنسیوں کی قیمت:** AI ٹولز، سافٹ وی",0.2,12.72
+2,Qwen3.5-2B,English,How can AI help small businesses manage their inventory?,"AI can act as a powerful catalyst for small businesses, turning scattered data into actionable insights and helping to cut costs, reduce waste, and focus on their core products. Here are the key ways AI transforms inventory management for small operations:
 
-**1. کاروبار کا آغاز آسان ہونا**
-انٹرنیٹ پر کئی بڑے مارکیٹنگ اور ڈیٹا سروسز موجود ہیں جو آپ کو شروع کرنے میں مدد دیتے ہیں۔ آپ کو اپنی ویب سائٹ، سوشل میڈیا پروفائل یا ایپس بنانے کی ضرورت نہیں پڑتی، صرف آپ کا پروڈکٹ اور اس کی قیمت بنائیں۔
+### 1. Predictive Demand Forecasting
+Small businesses often struggle with overstocking or stockouts due to unpredictable sales. AI excels at this by analyzing historical sales data, seasonal trends, marketing campaigns, and even external factors (like weather or economic indicators) to **accurately predict future demand**.
+*   **The Impact**: This minimizes capital tied up in obsolete inventory while ensuring you never miss a sale, optimizing cash flow at every step.
 
-**2. 24 گھنٹے کی کامیابی (24/7 Availability)**
-انٹرنی",12.76
-2,English,Why is customer feedback important for a business?,Qwen3.5-2B,1.0,"Customer feedback is the lifeblood of any successful business because it provides a direct window into what matters most to your customers while offering a roadmap for continuous improvement. Beyond simply knowing ""what"" people are saying, actionable feedback allows businesses to anticipate needs before they become problems and drive long-term growth.
+### 2. Smart Reordering and Lead Times
+Instead of setting arbitrary reorder points, AI algorithms monitor sales velocity and consumption rates in real-time. They can predict exactly when items will be depleted and suggest optimal reorder quantities.
+*   **The Impact**: Reduces holding costs and prevents the",1.0,12.92
+6,Qwen3.5-2B,Roman Urdu,AI business ke stock aur inventory ko manage karne mein kaise madad karti hai?,"AI Business (jaise Machine Learning teams, Data Science Labs, ya AI Product Development) mein stock aur inventory ka concept yeh nahi hai ke aapko electronics khareedne honge, balki yeh **""Intangible Inventory""** (Jugaad, Research Papers, Model Versions, License Keys) ke zariye kaam karta hai.
 
-Here are the key reasons why customer feedback is crucial:
+AI business mein stock ko manage karne ke liye unique challenges aur solutions hain jo regular retail business se alag hote hain. Iske 4 main tarike yeh hain:
 
-### 1. Identifying Product Strengths and Weaknesses
-Feedback helps you understand exactly what is working perfectly (highly rated features) and where things need significant improvement (complaints or missed opportunities). This data enables you to prioritize resources effectively, fixing the things that hurt the most and enhancing where people are already happy.
+### 1. Dynamic ""Model Versioning"" Inventory (Research Stock)
+Research teams aksar ek hi topic par bahut saare models experiment karte hain.
+*   **Problem:** Agar aapko 500 versions of a ""Text Classification Model"" ke liye resources milne hain, to aapko sabko stock kyun rakha?
+*   **AI",1.0,12.77
+10,Qwen3.5-2B,Urdu,چھوٹے کاروبار میں مصنوعی ذہانت استعمال کرنے کے کیا خطرات ہو سکتے ہیں؟,"چھوٹے کاروباروں میں مصنوعی ذہانت (AI) کا استعمال ایک انتہائی مفید اور غیر ملکی نسلِ جان (Global talent) کے ذریعے عملے کو شامل کرنے کا ایک بہترین راستہ ہے۔ تاہم، نئی تکنیکی جہاں جان کے بعد بھی یہاں جڑے ہوئے ""نئی ثقافت"" (New culture) کے مسائل بھی سامنے آتے ہیں جو چھوٹے کاروبار رہنمائی بھی نہیں کر سکتے۔
 
-### 2. Shaping the Future of Products and Services
-Customer feedback is not just retrospective; it is a leading indicator of future trends. By listening to customer needs, you stay ahead of competitors who may have already lost the market due to misreading consumer trends. This keeps your product strategy relevant and",12.72
-6,Roman Urdu,Customer feedback business ke liye kyun zaroori hai?,Qwen3.5-2B,1.0,"Customer feedback business ke liye kaafi zaroori hota hai kyunki yeh sirf ek simple data point nahi hai, balki yeh companies ko **business ko maloomat dalta hai**. Har company ke business model alag hota hai, lekin universal rules ye hain:
+یہاں کچھ اہم خطرات کا جائزہ لیا گیا ہے:
 
-1.  **Product Improvement aur Quality Control:** Sabse pehle feedback ka zariya company ye samajh sakte hai ki customers kismat kaha use karein. Agar koi feature nahi work kar raha hai ya customer complain kar raha hai, tabhi usi par fix karne ka kaam start ho jata hai. Badshahi ka khaas tarah mein innovation banana bhi iska result hai.
-
-2.  **Marketing aur Sales Strategy:** Jis ek cheez customer behtar samajh le, usse wo aur orders deti hai. Feedback se company pata lene chahiye ki k",12.5
-10,Urdu,آن لائن مصنوعات فروخت کرنے سے کاروبار کو کیا فائدہ ہوتا ہے؟,Qwen3.5-2B,1.0,"آن لائن مصنوعات فروخت کرنا صرف ایک ماہرے کھانے کے چارٹ نہیں ہے، بلکہ یہ ایک قابلِ تحفظ اور پلگگین (Plug-and-Play) کمپنی بنانے کا سب سے بڑا انتہاستارہ مقصد ہے۔ اس کے اصلی فوائد مختلف پہلوؤں کو مدنظر رکھتے ہوئے یہاں تفصیل سے بیان کیے گئے ہیں:
-
-### 1. جگہ کی کمی میں اضافے
-یہ ایک عالمی مسائل ہے کہ کپڑے اور سامان پر بڑی جگہ ہونے کی ضرورت ہے۔ آن لائن بیچش کرنے سے آپ کو ملک کے داخلی بگاڑ (Dump) کو روکا جا سکتا ہے اور جاری خریداریوں کو بچایا جا سکتا ہے، جس سے زمین، گھر اور پارکوں پر ب",12.78
+### 1. فن تعمیر اور ٹیم کی پابن (Lack of Technical Expertise)
+چھوٹے کاروبار عام لوگوں پر منحصر ہوتا ہے۔ اگر یہاں کوئی فنکار (Designer), ڈیزائنر (Developer",1.0,12.83

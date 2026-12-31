@@ -1,28 +1,23 @@
-﻿id,language,question,model,temperature,answer,answer_time_seconds
-2,English,Why is customer feedback important for a business?,Qwen3.5-4B,0.2,"Customer feedback is often described as the **lifeblood of a business**. It serves as a direct line of communication between the company and the people who drive its revenue. Without it, a business is essentially flying blind, making decisions based on assumptions rather than reality.
+﻿id,model,language,question,answer,temperature,answer_time_seconds
+2,Qwen3.5-4B,English,How can AI help small businesses manage their inventory?,"AI can transform inventory management for small businesses by shifting them from reactive, manual processes to proactive, data-driven strategies. For small businesses that often lack dedicated inventory teams, AI acts as a force multiplier, offering precision and efficiency that would otherwise be too costly to implement manually.
 
-Here are the key reasons why customer feedback is critical for business success:
+Here are the key ways AI helps small businesses manage inventory:
 
-### 1. Drives Product and Service Improvement
-Feedback provides real-world data on what works and what doesn't.
-*   **Identify Pain Points:** Customers will often point out bugs, confusing features, or service gaps that internal teams missed.
-*   **Prioritize Development:** Instead of guessing what to build next, companies can focus resources on features that customers actually want and need.
-*   **Iterate Faster:** Continuous feedback loops allow businesses to refine their offerings quickly, staying ahead of competitors.
+### 1. Accurate Demand Forecasting
+One of the biggest challenges for small businesses is guessing how much stock to order. AI analyzes historical sales data, seasonal trends, marketing campaigns, and even external factors (like weather or local events) to predict future demand with high accuracy.
+*   **Benefit:** This prevents the common pitfalls of **overstocking** (tying up cash and risking obsolescence) and **understocking** (missing sales opportunities and losing customers).
 
-### 2. Enhances Customer Loyalty and Retention
-Customers feel valued when their opinions are heard and acted upon.
-*",16.73
-6,Roman Urdu,Customer feedback business ke liye kyun zaroori hai?,Qwen3.5-4B,0.2,"Customer feedback (mushahid) kisi bhi business ke liye sirf ek option nahi, balki ek **zariya (channel)** hai jisse aap apne business ko behtar bana sakte hain. Iske kuch mukhya fayde aur zarooriyat ye hain:
+### 2. Automated Reordering and Safety Stock
+Instead of relying on spreadsheets or manual emails, AI systems can be set up to trigger automatic purchase",0.2,16.97
+6,Qwen3.5-4B,Roman Urdu,AI business ke stock aur inventory ko manage karne mein kaise madad karti hai?,"AI (Artificial Intelligence) business ke stock aur inventory management mein ek game-changer ki tarah kaam karti hai. Ye purane manual ya basic software-based systems se behtar hai kyunki ye data ko analyze karke predictive decisions lene mein madad karta hai.
 
-### 1. Customer Satisfaction aur Loyalty Badhana
-Jab aap customers se unki baat sunte hain aur unki shikayat ya sujhav par amal karte hain, toh unka mehsoos hota hai ki unki raaye matter karti hai. Ye unhe **loyal** banata hai aur unhe wapas aane par majboor karta hai. Ek satisfied customer naye customers se zyada value deta hai.
+Yahan kuch mukhya tarike hain jinse AI inventory management mein madad karta hai:
 
-### 2. Product ya Service ko Improve karna
-Feedback se aapko pata chalta hai ki:
-*   Product mein koi",16.89
-10,Urdu,آن لائن مصنوعات فروخت کرنے سے کاروبار کو کیا فائدہ ہوتا ہے؟,Qwen3.5-4B,0.2,"آن لائن مصنوعات فروخت کرنا (آن لائن بیزنس) آج کے دور میں کاروبار کے لیے ایک بہت ہی طاقتور اور منافع بخش ذریعہ بن چکا ہے۔ اس کے پیچھے کئی اہم فوائد چھپے ہوئے ہیں جو روایتی کاروبار کے مقابلے میں کاروبار کو آگے بڑھانے میں مدد دیتے ہیں:
+### 1. Predictive Demand Forecasting (Bhavishya ki Demand ka Pehchanna)
+Sabse bada fayda ye hai ki AI purane data ko analyze karke bata sakta hai ki aage kitna product chahiye hoga.
+*   **Kaise kaam karta hai:** Ye historical sales data, seasonality (mausam), marketing campaigns, aur external factors (jaise holidays ya economic trends) ko dekhta hai.
+*   **Fayda:** Aapko puri tarah se stock na hone ki d",0.2,16.94
+10,Qwen3.5-4B,Urdu,چھوٹے کاروبار میں مصنوعی ذہانت استعمال کرنے کے کیا خطرات ہو سکتے ہیں؟,"چھوٹے کاروبار (SMEs) مصنوعی ذہانت (AI) کو اپنانے کے لیے بہت زیادہ امیدوار ہیں، کیونکہ یہ انہیں کارکردگی میں اضافہ اور خرچوں میں کمی دے سکتا ہے۔ تاہم، اس نئی ٹیکنالوجی کو غور سے استعمال نہ کرنے پر کئی اہم خطرات بھی موجود ہیں:
 
-یہاں ان فوائد کی تفصیل دی جا رہی ہے:
-
-**1. گلوبل مارکیٹ تک رسائی (Global Market Access)**
-آن لائن بیزنس کی سب سے بڑی خصوصیت یہ ہے کہ آپ اپنے مقامی بازار کی حدود سے باہر جا سکتے ہیں۔ آپ اپنے پروڈکٹس کو دنیا بھر کے گاہکوں تک پہنچا سکتے ہیں، چاہے وہ آپ کے ش",16.76
+**1. ڈیٹا کا بھروسہ اور غلط معلومات (Data Reliability)**
+AI کے نظام اکثر ""ہالوسینٹ"" (Hallucinations) پیدا کر سکتے ہیں، یعنی وہ غلط معلومات یا غیر حقیقی حقائق کو درست ظاہر کر سکتے ہیں۔ چھوٹے کاروبار میں جو لوگ AI پر انحصار کرتے ہیں، وہ بغیر کسی چیک کیے اس کی معلومات پر عمل کر سکتے",0.2,17.07

@@ -56,3 +56,18 @@ Learned how to load and run open-source models, compare their performance, under
 **Understanding:**
 
 Learned how to evaluate language model answers using human judgment, identify incorrect or misleading responses, and document model failures. Also explored how AI automation can help small businesses with their daily operations, prepared business outreach messages, and practised understanding business needs through a mock interview.
+
+## Day 05 – Capstone 1: Two Model Comparison
+
+**Tasks:**
+- Compared Qwen3.5-2B and Qwen3.5-4B using 20 business-related questions.
+- Generated and evaluated 40 model answers.
+- Compared answer quality, response time, tokens per second, and GPU memory usage.
+- Prepared a one-page model recommendation.
+- Prepared and practised a five-minute presentation.
+- Prepared two constructive feedback examples for the AI automation business idea.
+- Created project documentation and a README explaining how to run the notebook and the final results.
+
+**Understanding:**
+
+Learned how to compare language models using practical business questions and performance metrics. Understood the importance of answer quality, speed, and memory usage when selecting a model. Also learned how to present evaluation results, explain model weaknesses, and document the use of AI during a project.
